@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=4000&pause=1000&center=true&vCenter=true&width=800&height=70&lines=Hello!+I'm+Ricardo+Rosario!;Studying+to+become+a+certified+Fullstack+Developer+💡)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=4000&pause=1000&center=true&vCenter=true&width=800&height=70&lines=Hello!+I'm+Ricardo+Rosario!;Aspiring+to+become+a+certified+Fullstack+Developer+💡)](https://git.io/typing-svg)
 
 <h4 align="left"><b>I'm currently certified in:</b></h4>
 
